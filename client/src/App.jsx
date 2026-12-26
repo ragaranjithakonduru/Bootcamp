@@ -324,7 +324,7 @@ export default function App() {
                   {p.image && (
                     <img
                       className="post-image"
-                      src={`http://localhost:5000${p.image}`}
+                      src={`${import.meta.env.VITE_API_URL || "https://bootcamp-pr9i.onrender.com"}${p.image}`}
                       alt="Post attachment"
                     />
                   )}
